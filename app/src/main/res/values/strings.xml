@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TapLock</string>
+    <string name="admin_description">اجازه قفل کردن صفحه با فرمان کاربر</string>
+</resources>
